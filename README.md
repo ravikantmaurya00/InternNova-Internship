@@ -26,7 +26,7 @@ A single case study (an e-commerce platform, with Amazon.in as the reference exa
 | 1 | Cyber Security Fundamentals & Network Basics | 100 | Completed | `Cyber_Security_Week1_Assignment_Report.pdf` |
 | 2 | Network Basics & Security | 100 | Completed | `Cyber_Security_Week2_Assignment_Report.pdf` |
 | 3 | Malware, Phishing & Security Awareness | 100 | Completed | `Cyber_Security_Week3_Assignment _Report.pdf` |
-| 4 | *To be updated* | - | Pending | - |
+| 4 | Vulnerability Assessment & Penetration Testing Basics | 100 | Completed | `Cyber_Security_Week4_Assignment_Report.pdf` |
 | 5 | *To be updated* | - | Pending | - |
 | 6 | *To be updated* | - | Pending | - |
 
@@ -94,19 +94,38 @@ A single case study (an e-commerce platform, with Amazon.in as the reference exa
 - Listed ten malware prevention habits and explained five in depth.
 - Worked through a realistic scenario and designed an awareness poster.
 
+## Week 4: Vulnerability Assessment & Penetration Testing Basics
+
+**Objective:** Learn how security professionals find, assess and report weaknesses in an authorized environment.
+
+| Task | Topic | Marks |
+|---|---|---|
+| 1	| Understanding Vulnerabilities (vulnerability, threat, risk, exploit, VA) | 20 |
+| 2	| Common Security Vulnerabilities (8 covered)	| 20 |
+| 3	| Vulnerability Assessment Process (Identify to Re-scan) with flowchart	| 15 |
+| 4	| Penetration Testing Basics (VA vs PT, authorization, lifecycle diagram)	| 20 |
+| 5	| Safe Practical Activity (read-only assessment of my own computer)	| 15 |
+| 6	| Security Finding Report (5 findings with risk, impact, recommendation)	| 10 |
+| | **Total** | **100** |
+
+Safety note: All practical work was done only on my own computer. No third-party system was scanned, tested or attacked.
+
 ## Repository Structure
 
-```.
+```
+.
 ├── README.md
 ├── Week1/
-|    └── Cyber_Security_Week1_Assignment_Report.pdf
+│   └── Cyber_Security_Week1_Assignment_Report.pdf
 ├── Week2/
-|    └── Cyber_Security_Week2_Assignment_Report.pdf
+│   └── Cyber_Security_Week2_Assignment_Report.pdf
 ├── Week3/
-|     └── Cyber_Security_Week3_Assignment_Report.pdf
+│   └── Cyber_Security_Week3_Assignment_Report.pdf
 ├── Week4/
+│   └── Cyber_Security_Week4_Assignment_Report.pdf
 ├── Week5/
 └── Week6/
+
 ```
 ## Submission Guidelines
 
